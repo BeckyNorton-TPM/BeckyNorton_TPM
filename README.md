@@ -1,24 +1,27 @@
 # Hi, I'm Becky Norton
-
 Technical Program Manager with a background in SaaS product
 development and enterprise software programs.
 
-Currently building **Project DocForge** — an AI-powered tool that
-turns raw project documents into polished deliverables like charters,
-status reports, and closing docs.
+I build small, functional projects to demonstrate end-to-end TPM
+skills — scoping, planning, execution, and delivery — on real
+working software.
 
 ## What I'm working on
-- **Project DocForge** — upload PDFs, Word docs, and spreadsheets;
-  get AI-suggested project documentation back in Word or PDF format
-- Showcasing end-to-end TPM skills: charter → sprint execution →
-  delivery → retrospective
+
+- **Vacation Expense Tracker** — a full-stack app to log vacation
+  expenses in local currency, auto-convert to USD via live exchange
+  rates, and track running totals by category. Built to showcase
+  scoping and planning artifacts (PRD, roadmap, decisions log) alongside
+  working code.
+
+## TPM toolkit demonstrated across these projects
+Project charters · PRDs · RAID logs · ADRs / decisions logs ·
+Sprint planning · GitHub Projects & Milestones · Stakeholder
+communication · Risk management
 
 ## Stack
-React · TypeScript · Tailwind · Node.js · Claude API
-
-## TPM toolkit
-Project charters · RAID logs · ADRs · Sprint planning
-GitHub Projects · Stakeholder communication · Risk management
+Flask · SQLite · React · Currency exchange API · Claude Code
 
 ## Connect
 https://www.linkedin.com/in/beckynortonpmpcsm/
+
