@@ -14,7 +14,7 @@ expenses in local currency, auto-convert to USD via live exchange
 rates, and track running totals by category. Built to showcase
 scoping and planning artifacts (PRD, roadmap, decisions log) alongside
 working code.
-* &#x20; 🔗 \[Live demo](https://vacation-expense-tracker.vercel.app) · \[Repo](https://github.com/BeckyNorton-TPM/vacation-expense-tracker)
+* &#x20; 🔗 **Live demo:** (https://vacation-expense-tracker.vercel.app) · **Repo:** (https://github.com/BeckyNorton-TPM/vacation-expense-tracker)
 
 ## TPM toolkit demonstrated across these projects
 
